@@ -1,0 +1,12 @@
+# Lightroom SDK
+LrC_15.1_202512101606-1bb801a8.release_SDK/
+Lightroom Classic SDK Guide_1765860468.pdf
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+
+# User settings
+.claude/
